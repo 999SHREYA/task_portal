@@ -43,4 +43,17 @@ if (env.isProduction && (!process.env.JWT_ACCESS_SECRET || !process.env.JWT_REFR
   throw new Error('JWT_ACCESS_SECRET and JWT_REFRESH_SECRET must be set in production');
 }
 
+if (env.isProduction && !process.env.MONGO_URI) {
+  throw new Error('MONGO_URI must be set in production (Atlas connection string)');
+}
+
+if (env.isProduction && /localhost|127\.0\.0\.1/.test(env.mongoUri)) {
+  throw new Error('MONGO_URI points at localhost — set your Atlas mongodb+srv://... string on Render');
+}
+
+/** Safe for logs: password stripped. */
+export function redactedMongoUri(uri: string): string {
+  return uri.replace(/\/\/([^:/@]+):([^@]+)@/, '//$1:***@');
+}
+
 export default env;
