@@ -23,6 +23,7 @@
     "node": ">=20"
   },
   "dependencies": {
+    "@types/node": "^26.6.6",
     "bcryptjs": "^3.0.3",
     "cloudinary": "^2.11.0",
     "cookie-parser": "^1.4.7",
@@ -37,6 +38,7 @@
     "multer": "^2.5.0",
     "nodemailer": "^10.5.0",
     "swagger-ui-express": "^5.0.1",
+    "typescript": "^5.9.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -47,7 +49,6 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/morgan": "^1.9.10",
     "@types/multer": "^2.3.0",
-    "@types/node": "^26.6.6",
     "@types/nodemailer": "^8.0.2",
     "@types/supertest": "^7.2.1",
     "@types/swagger-ui-express": "^4.1.8",
@@ -55,7 +56,6 @@
     "mongodb-memory-server": "^11.3.0",
     "supertest": "^7.3.2",
     "ts-jest": "^29.4.15",
-    "tsx": "^4.23.15",
-    "typescript": "^5.9.3"
+    "tsx": "^4.23.15"
   }
 }
